@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">یادآوری</string>
+    <string name="designer_credit">طراح:حسین اسدی</string>
+    <string name="app_tagline">مدیریت هوشمند کارها و قرارهای روزانه</string>
+    <string name="notification_channel_alarm_name">آلارم‌های دقیق</string>
+    <string name="notification_channel_alarm_desc">پخش آلارم و نمایش تمام‌صفحه حتی هنگام خاموش بودن صفحه نمایش</string>
+    <string name="notification_channel_general_name">اعلان‌های یادآوری</string>
+    <string name="notification_channel_general_desc">اعلان کارهای روزانه و قرارهای ثبت‌شده</string>
+    <string name="nav_today">امروز</string>
+    <string name="nav_calendar">تقویم</string>
+    <string name="nav_tasks">کارها</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="action_add_reminder">افزودن یادآوری</string>
+    <string name="action_snooze">تعویق ۱۰ دقیقه</string>
+    <string name="action_dismiss">خاموش کردن آلارم</string>
+    <string name="action_complete">انجام شد</string>
+</resources>

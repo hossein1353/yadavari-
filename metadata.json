@@ -1,0 +1,6 @@
+{
+  "name": "یادآوری",
+  "description": "نرم‌افزار ثبت کارهای روزانه و قرارها بر اساس تقویم هجری شمسی با آلارم هوشمند هنگام خاموش بودن صفحه",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
